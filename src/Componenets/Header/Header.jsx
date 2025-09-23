@@ -1,85 +1,27 @@
-// import React from "react";
-// import "./Header.css";
-
-// function Header() {
-//   return (
-//     <header className="header">
-//       {/* Left Section (Logo + Location) */}
-//       <div className="header__left">
-//         {/* Logo */}
-//         <a href="/">
-//           <img
-//             src="https://pngimg.com/uploads/amazon/amazon_PNG11.png"
-//             alt="amazon logo"
-//             className="header__logo"
-//           />
-//         </a>
-
-//         {/* Delivery Location */}
-//         <div className="header__location">
-//           <span className="header__locationIcon">📍</span>
-//           <div>
-//             <p>Delivering to</p>
-//             <span>Ethiopia</span>
-//           </div>
-//         </div>
-//       </div>
-
-//       {/* Middle Section (Search Bar) */}
-//       <div className="header__search">
-//         <select className="header__searchCategory">
-//           <option>All</option>
-//           <option>Electronics</option>
-//           <option>Books</option>
-//           <option>Fashion</option>
-//         </select>
-//         <input type="text" placeholder="Search Amazon" />
-//         <button className="header__searchButton">🔍</button>
-//       </div>
-
-//       {/* Right Section (Nav Options) */}
-//       <div className="header__right">
-//         <div className="header__option">
-//           <span>Hello, sign in</span>
-//           <span className="header__optionBold">Account & Lists</span>
-//         </div>
-//         <div className="header__option">
-//           <span>Returns</span>
-//           <span className="header__optionBold">& Orders</span>
-//         </div>
-//         <div className="header__cart">
-//           🛒 <span className="header__cartCount">0</span>
-//         </div>
-//       </div>
-//     </header>
-//   );
-// }
-
-// export default Header;
 import "../Header/Header.css";
-
-// MUI Icons
+import { Link } from "react-router-dom";
 import LocationOnIcon from "@mui/icons-material/LocationOn";
 import SearchIcon from "@mui/icons-material/Search";
 import ShoppingCartIcon from "@mui/icons-material/ShoppingCart";
 import ArrowDropDownIcon from "@mui/icons-material/ArrowDropDown";
-
+import { useContext } from "react";
+import { DataContext } from "../DataProvider/DataProvider";
 
 function Header() {
+  const [{ basket }] = useContext(DataContext); // get basket from context
+
   return (
     <header className="header">
       {/* Left Section (Logo + Location) */}
       <div className="header__left">
-        {/* Logo */}
-        <a href="/">
+        <Link to="/">
           <img
             src="https://pngimg.com/uploads/amazon/amazon_PNG11.png"
             alt="amazon logo"
             className="header__logo"
           />
-        </a>
+        </Link>
 
-        {/* Delivery Location */}
         <div className="header__location">
           <LocationOnIcon className="header__locationIcon" />
           <div>
@@ -94,8 +36,9 @@ function Header() {
         <select className="header__searchCategory">
           <option>All</option>
           <option>Electronics</option>
-          <option>Books</option>
-          <option>Fashion</option>
+          <option>Jewelery</option>
+          <option>Men's Clothing</option>
+          <option>Women's Clothing</option>
         </select>
         <input type="text" placeholder="Search Amazon" />
         <button className="header__searchButton">
@@ -103,7 +46,6 @@ function Header() {
         </button>
       </div>
 
-      {/* Right Section (Nav Options) */}
       {/* Language Selector */}
       <div className="header__language">
         <img
@@ -115,19 +57,23 @@ function Header() {
         <ArrowDropDownIcon fontSize="small" />
       </div>
 
+      {/* Right Section (Nav Options) */}
       <div className="header__right">
-        <div className="header__option">
+        <Link to="/auth" className="header__option">
           <span>Hello, sign in</span>
           <span className="header__optionBold">Account & Lists</span>
-        </div>
-        <div className="header__option">
+        </Link>
+
+        <Link to="/orders" className="header__option">
           <span>Returns</span>
           <span className="header__optionBold">& Orders</span>
-        </div>
-        <div className="header__cart">
+        </Link>
+
+        {/* Cart (Dynamic Count) */}
+        <Link to="/cart" className="header__cart">
           <ShoppingCartIcon />
-          <span className="header__cartCount">0</span>
-        </div>
+          <span className="header__cartCount">{basket.length}</span>
+        </Link>
       </div>
     </header>
   );

@@ -1,177 +1,198 @@
-.header__locationIcon {
-  color: white;
-  margin-right: 5px;
-}
-
-.header__searchButton {
-  background: #febd69;
-  border: none;
-  padding: 5px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.header__cart {
-  display: flex;
-  align-items: center;
-  font-size: 18px;
-  margin-left: 15px;
-  cursor: pointer;
-}
-
-.header__cart .MuiSvgIcon-root {
-  font-size: 28px;
-}
-/* Header container */
+/* Header Container */
 .header {
-  width: 100%;
-  height: 60px; /* fixed height like Amazon */
-  background-color: #131921;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 10px;
+  background-color: #131921;
+  padding: 10px 20px;
   color: white;
-  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-wrap: wrap;
+
 }
 
-/* Logo */
-.header__logo {
-  width: 100px; /* Amazon’s logo size */
-  object-fit: contain;
-  margin-right: 15px;
-  margin-top: 5px; /* align like Amazon */
-  cursor: pointer;
-}
-
-/* Left section (logo + location) */
+/* Left Section */
 .header__left {
   display: flex;
   align-items: center;
 }
 
-/* Location section */
+.header__logo {
+  width: 100px;
+  object-fit: contain;
+  margin-right: 10px;
+  cursor: pointer;
+   border-radius: 6px;     /* rounded corners */
+  transition: background-color 0.3s ease;
+}
+.header__logo:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* subtle white highlight */
+}
+
 .header__location {
   display: flex;
   align-items: center;
-  padding: 5px;
+  gap: 5px;
   cursor: pointer;
+  padding: 5px 8px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
 }
 
-.header__location p {
-  margin: 0;
-  font-size: 12px;
-  color: #ccc;
+.header__location:hover {
+  background-color: rgba(255, 255, 255, 0.2);
 }
-
-.header__location span {
-  font-size: 14px;
-  font-weight: bold;
-  color: white;
-}
-
-/* Search bar */
+/* Search Bar */
 .header__search {
   display: flex;
-  flex: 1; /* expand to take center space */
-  max-width: 800px;
-  height: 40px;
+  flex: 1;
+  max-width: 600px;
   margin: 0 10px;
 }
 
 .header__searchCategory {
-  background: #f3f3f3;
   border: none;
-  outline: none;
-  padding: 0 10px;
-  font-size: 14px;
+  padding: 5px;
+  background-color: #f3f3f3;
+  border-radius: 2px 0 0 2px;
 }
 
 .header__search input {
   flex: 1;
+  padding: 5px 10px;
   border: none;
   outline: none;
-  font-size: 14px;
-  padding: 0 10px;
 }
 
-.header__searchButton {
-  background: #febd69;
+/* .header__searchButton {
+  background-color: #febd69;
   border: none;
-  width: 45px;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 0 2px 2px 0;
   display: flex;
   align-items: center;
   justify-content: center;
+} */
+
+.header__searchButton {
+  background-color: #febd69;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 0 4px 4px 0;
   cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.header__searchButton:hover {
+  background-color: #f3a847;
 }
 
-/* Right section */
-.header__right {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-}
-
-/* Language selector */
 .header__language {
   display: flex;
   align-items: center;
-  margin: 0 10px;
+  gap: 3px;
+  padding: 5px 8px;
+  border-radius: 6px;
   cursor: pointer;
+  transition: background-color 0.3s ease;
 }
 
+.header__language:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
 .header__flag {
-  width: 22px;
-  height: 16px;
-  margin-right: 5px;
-  object-fit: cover;
+  width: 20px;
+  height: 14px;
+  margin-right: 4px;
 }
 
-.header__language span {
-  font-size: 14px;
-  font-weight: bold;
-  margin-right: 2px;
+/* Right Section (Links + Cart) */
+.header__right {
+  display: flex;
+  align-items: center;
 }
 
-/* Account, Orders */
-.header__option {
+/* .header__option {
   display: flex;
   flex-direction: column;
   margin: 0 10px;
   font-size: 12px;
+  color: white;
+  text-decoration: none;
   cursor: pointer;
-}
+} */
 
-.header__optionBold {
-  font-size: 14px;
-  font-weight: bold;
+.header__option {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: 6px; /* rounded box */
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  text-decoration: none;
   color: white;
 }
 
+.header__option:hover {
+  background-color: rgba(255, 255, 255, 0.2); /* subtle white highlight */
+}
+/* .header__option span {
+  display: block;
+} */
+
+.header__optionBold {
+  font-weight: bold;
+}
+
+
 /* Cart */
+/* Cart hover effect */
 .header__cart {
   display: flex;
   align-items: center;
-  position: relative;
-  margin-left: 15px;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 6px;
   cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: white;
+  text-decoration: none;
 }
 
-.header__cart .MuiSvgIcon-root {
-  font-size: 30px;
+.header__cart:hover {
+  background-color: rgba(255, 255, 255, 0.2);
 }
 
+/* Cart count styling */
 .header__cartCount {
-  position: absolute;
-  top: 2px;
-  right: -8px;
-  background: #f08804;
-  color: black;
-  font-weight: bold;
-  font-size: 14px;
-  padding: 2px 5px;
-  border-radius: 50%;
+  margin-left: 2px;
+  font-weight: 700;
+  color: #febd69;
+/* Responsive */
+@media (max-width: 1024px) {
+  .header__search {
+    max-width: 400px;
+  }
+  .header__right {
+    display: none; /* hide links on smaller screens */
+  }
 }
 
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header__search {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .header__left {
+    margin-bottom: 5px;
+  }
+}
