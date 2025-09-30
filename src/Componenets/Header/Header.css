@@ -10,7 +10,6 @@
   top: 0;
   z-index: 100;
   flex-wrap: wrap;
-
 }
 
 /* Left Section */
@@ -24,7 +23,7 @@
   object-fit: contain;
   margin-right: 10px;
   cursor: pointer;
-   border-radius: 6px;     /* rounded corners */
+  border-radius: 6px; /* rounded corners */
   transition: background-color 0.3s ease;
 }
 .header__logo:hover {
@@ -147,7 +146,6 @@
   font-weight: bold;
 }
 
-
 /* Cart */
 /* Cart hover effect */
 .header__cart {
@@ -171,6 +169,7 @@
   margin-left: 2px;
   font-weight: 700;
   color: #febd69;
+}
 /* Responsive */
 @media (max-width: 1024px) {
   .header__search {

@@ -51,13 +51,13 @@
   transform: translateY(10px); /* small slide down effect */
   background-color: var(--primary-shade);
   border: 1px solid #fcd200;
-  border-radius: 4px;
+  border-radius: 20px;
+  
   padding: 8px 12px;
   font-weight: 600;
   cursor: pointer;
   transition: opacity 0.3s ease, transform 0.3s ease;
 }
-
 .productCard:hover .addToCart {
   opacity: 1;
   visibility: visible;

@@ -16,7 +16,7 @@
 
 .image {
   width: 100%;
-  height: 800px; 
+  height: 500px; 
   object-fit: cover; /* crop to fit like Amazon */
 }
 @media (max-width: 768px) {

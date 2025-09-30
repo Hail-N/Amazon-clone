@@ -26,7 +26,7 @@ function Header() {
           <LocationOnIcon className="header__locationIcon" />
           <div>
             <p>Delivering to</p>
-            <span>Ethiopia</span>
+            <span>Canada</span>
           </div>
         </div>
       </div>
@@ -49,7 +49,7 @@ function Header() {
       {/* Language Selector */}
       <div className="header__language">
         <img
-          src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg"
+          src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Flag_of_Canada.svg"
           alt="US Flag"
           className="header__flag"
         />

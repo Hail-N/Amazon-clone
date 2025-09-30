@@ -13,23 +13,23 @@ function LowerHeader() {
 
       {/* Middle Links */}
       <div className="navbar__links">
-        <Link to="/haul">Amazon Haul</Link>
-        <Link to="/prime-deals">Early Prime Deals</Link>
-        <Link to="/medical">Medical Care</Link>
-        <Link to="/luxury">Luxury Stores</Link>
-        <Link to="/bestsellers">Best Sellers</Link>
+        <Link to="/haul">Back to School</Link>
+        <Link to="/prime-deals">Deals Store</Link>
+        <Link to="/medical">Books</Link>
+        <Link to="/luxury">Kindle Books</Link>
+        <Link to="/bestsellers">Buy Again</Link>
         <Link to="/new-releases">New Releases</Link>
         <Link to="/basics">Amazon Basics</Link>
-        <Link to="/groceries">Groceries</Link>
+        <Link to="/groceries">Off to University</Link>
         <Link to="/prime">Prime</Link>
-        <Link to="/registry">Registry</Link>
+        <Link to="/registry">Big Deals coming soon</Link>
         <Link to="/customer-service">Customer Service</Link>
       </div>
 
       {/* Right - Promo */}
-      <div className="navbar__promo">
+      {/* <div className="navbar__promo">
         <span>Prime Big Deal Days is October 7-8</span>
-      </div>
+      </div> */}
     </nav>
   );
 }
